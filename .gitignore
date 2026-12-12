@@ -1,6 +1,7 @@
 data/*
 !data/.gitkeep
 
+data/
 .ipynb_checkpoints/
 
 .DS_Store
@@ -10,3 +11,4 @@ data/*
 
 # Local Anaconda files
 anaconda_projects/
+models/
