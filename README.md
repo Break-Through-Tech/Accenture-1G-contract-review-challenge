@@ -11,7 +11,7 @@ An end-to-end machine learning solution designed to support commercial contract 
 
 | Name | GitHub Handle | Contribution |
 |---|---|---|
-| Sylvia Lamia | [@sylvialamia05-ux](https://github.com/sylvialamia05-ux) | ModernBERT model training and fine-tuning, comparative training experiments, classification threshold optimization, model selection and evaluation, explainable risk assessment framework, model integration, and full-stack development of ContractAI. |
+| Sylvia Lamia | [@sylvialamia05-ux](https://github.com/sylvialamia05-ux) | Data preprocessing, contract chunking, tokenization, ModernBERT model training and fine-tuning, comparative training experiments, classification threshold optimization, model selection and evaluation, explainable risk assessment framework, model integration, and full-stack development of ContractAI. |
 | Rashi Patel | [@rashi-codes-123](https://github.com/rashi-codes-123) | Exploratory data analysis, data preprocessing, contract chunking, chunking methodology optimization, tokenization, baseline evaluation, performance analysis, and bert-base-uncased training experimentation. |
 | Safi | [@thmfirst50-jpg](https://github.com/thmfirst50-jpg) | Baseline model development using TF-IDF and logistic regression, model training, and baseline performance evaluation. |
 | Sowmika | [@sowmika07237](https://github.com/sowmika07237) | Exploratory data analysis, final presentation development, and visualization of project findings. |
